@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* === Variáveis principais === */
+:root {
+    --cbjr-azul: #007bff;
+    --cbjr-verde: #28a745;
+    --cbjr-laranja: #fd7e14;
+    --cbjr-branco: #FFFFFF;
+    --cbjr-cinza: #f8f9fa;
+    --cbjr-preto: #212529;
+
+    --alto-contraste-fundo: #000000;
+    --alto-contraste-texto: #ffffff;
+    --alto-contraste-link: #FFD700;
+
+    --font-size: 1; /* escala base */
+}
+
+/* === Corpo === */
+body {
+    font-family: 'Montserrat', sans-serif;
+    font-size: calc(1rem * var(--font-size));
+    color: var(--cbjr-preto);
+    background-color: var(--cbjr-cinza);
+    line-height: 1.6;
+    transition: font-size 0.3s ease;
+}
+
+/* === Títulos escaláveis === */
+h1 { font-family: 'Bebas Neue', sans-serif; font-size: calc(4.5rem * var(--font-size)); color: var(--cbjr-branco); text-align: center; letter-spacing: 2px; text-shadow: 4px 4px 0px rgba(0,0,0,0.2); }
+h2 { font-family: 'Bebas Neue', sans-serif; font-size: calc(3.5rem * var(--font-size)); color: var(--cbjr-azul); text-align: center; margin-bottom: 2.5rem; text-shadow: 2px 2px 0px rgba(0,0,0,0.1); }
+p, label, a, li, input, textarea, button { font-size: calc(1rem * var(--font-size)); }
+
+/* === Header e Nav === */
+header {
+    background-color: var(--cbjr-azul);
+    border-bottom: 5px solid var(--cbjr-laranja);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.nav-link { color: var(--cbjr-branco); font-weight: 700; text-transform: uppercase; transition: color 0.3s ease, transform 0.3s ease; }
+.nav-link:hover { color: var(--cbjr-laranja); transform: translateY(-2px); }
+.nav-img { height: 60px; width: auto; }
+
+/* === Seção Inicio === */
+.inicio-fundo { background-image: url('img/skate-park-bg.jpg'); background-size: cover; background-position: center; border-radius: 20px; padding: 80px 40px; min-height: 550px; display: flex; flex-direction: column; align-items: center; justify-content: center; box-shadow: 0 10px 20px rgba(0,0,0,0.2); }
+.img-inicio { max-width: 90%; height: auto; border: 5px solid var(--cbjr-laranja); border-radius: 15px; box-shadow: 0 5px 15px rgba(0,0,0,0.3); transition: transform 0.3s ease; }
+.img-inicio:hover { transform: scale(1.02); }
+.botao-inicio { background-color: var(--cbjr-laranja); color: var(--cbjr-branco); border: none; border-radius: 50px; padding: 15px 40px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); transition: background-color 0.3s ease, transform 0.3s ease; }
+.botao-inicio:hover { background-color: #e66a00; transform: translateY(-2px); }
+
+/* === Banda === */
+#banda { background-color: var(--cbjr-branco); color: var(--cbjr-preto); padding: 5rem 0; }
+#banda .img-fluid { border: 4px solid var(--cbjr-verde); border-radius: 50%; box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+
+/* === Galeria === */
+#galeria { background-color: var(--cbjr-azul); color: var(--cbjr-branco); padding: 5rem 0; }
+.fundo-galeria { background-color: rgba(255,255,255,0.1); border-radius: 20px; padding: 40px; box-shadow: 0 5px 15px rgba(0,0,0,0.3); }
+#galeria .img-fluid { border: 3px solid var(--cbjr-laranja); border-radius: 12px; box-shadow: 0 4px 10px rgba(0,0,0,0.3); transition: transform 0.3s ease, box-shadow 0.3s ease; }
+#galeria .img-fluid:hover { transform: scale(1.05); box-shadow: 0 8px 20px rgba(0,0,0,0.4); }
+
+/* === Contato === */
+#contato { background-color: var(--cbjr-verde); color: var(--cbjr-branco); padding: 6rem 0; }
+.formulario { background-color: var(--cbjr-branco); padding: 3rem; border-radius: 20px; box-shadow: 0 0 25px rgba(0,0,0,0.3); color: var(--cbjr-preto); }
+.formulario label { color: var(--cbjr-preto); font-weight: 600; }
+.form-control { background-color: #e9ecef; border: 1px solid var(--cbjr-azul); color: var(--cbjr-preto); border-radius: 8px; }
+.form-control::placeholder { color: #6c757d; }
+.formulario button { background-color: var(--cbjr-azul); color: var(--cbjr-branco); border: none; border-radius: 50px; padding: 12px 30px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; box-shadow: 0 4px 8px rgba(0,0,0,0.2); transition: background-color 0.3s ease, transform 0.3s ease; }
+.formulario button:hover { background-color: #0056b3; transform: translateY(-2px); }
+
+/* === Footer === */
+footer { background-color: var(--cbjr-azul); color: var(--cbjr-branco); padding: 2.5rem; border-top: 5px solid var(--cbjr-laranja); text-align: center; font-style: italic; }
+footer i { font-size: 2.2em; margin: 0 15px; color: var(--cbjr-branco); transition: color 0.3s ease, transform 0.3s ease; }
+footer i:hover { color: var(--cbjr-laranja); transform: translateY(-2px); }
+
+/* === Botão flutuante de acessibilidade moderno === */
+#botao-acessibilidade {
+    background: linear-gradient(135deg, var(--cbjr-azul), var(--cbjr-laranja));
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+    font-size: 1.8rem;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    z-index: 1000;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+#botao-acessibilidade:hover { transform: translateY(-5px) scale(1.15) rotate(10deg); background: linear-gradient(135deg, var(--cbjr-laranja), var(--cbjr-azul)); box-shadow: 0 12px 30px rgba(0,0,0,0.45); }
+#botao-acessibilidade i { pointer-events: none; }
+
+/* Painel de opções animado */
+#opcoes-acessibilidade {
+    position: fixed;
+    bottom: 120px;
+    right: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(20px);
+    transition: opacity 0.4s ease, transform 0.4s ease;
+    z-index: 999;
+}
+#opcoes-acessibilidade.apresenta-lista { opacity: 1; pointer-events: all; transform: translateY(0); }
+
+/* Botões circulares dentro do painel */
+#opcoes-acessibilidade button {
+    background: linear-gradient(135deg, var(--cbjr-laranja), var(--cbjr-azul));
+    color: #fff;
+    border: none;
+    border-radius: 50%;
+    width: 60px;
+    height: 60px;
+    font-size: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+#opcoes-acessibilidade button:hover { transform: scale(1.2) rotate(-10deg); box-shadow: 0 10px 25px rgba(0,0,0,0.4); background: linear-gradient(135deg, var(--cbjr-azul), var(--cbjr-laranja)); }
+#opcoes-acessibilidade button i { animation: pulse 1.5s infinite; }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.15); } }
+
+/* === Alto contraste === */
+.alto-contraste {
+    background-color: var(--alto-contraste-fundo);
+    color: var(--alto-contraste-texto);
+}
+.alto-contraste header, .alto-contraste footer, .alto-contraste .formulario,
+.alto-contraste #banda, .alto-contraste #galeria, .alto-contraste #contato,
+.alto-contraste .inicio-fundo { background-color: var(--alto-contraste-fundo) !important; color: var(--alto-contraste-texto) !important; background-image: none !important; box-shadow: none !important; }
+.alto-contraste h1, .alto-contraste h2, .alto-contraste p, .alto-contraste .nav-link,
+.alto-contraste footer p, .alto-contraste label { color: var(--alto-contraste-texto) !important; text-shadow: none !important; }
+.alto-contraste .nav-link, .alto-contraste .botao-inicio, .alto-contraste .formulario button,
+.alto-contraste .btn-primary, .alto-contraste .menu-acessibilidade button { background-color: var(--alto-contraste-link) !important; color: var(--alto-contraste-texto) !important; border: 1px solid var(--alto-contraste-link) !important; box-shadow: none !important; }
+.alto-contraste .form-control { background-color: var(--alto-contraste-fundo) !important; color: var(--alto-contraste-texto) !important; border: 1px solid var(--alto-contraste-link) !important; }
+.alto-contraste .form-control::placeholder { color: var(--alto-contraste-texto) !important; }
+.alto-contraste .img-fluid { border: 2px solid var(--alto-contraste-link) !important; box-shadow: none !important; }
